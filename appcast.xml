@@ -3,6 +3,14 @@
     <channel>
         <title>WhimsyRun</title>
         <item>
+            <title>0.2.2</title>
+            <pubDate>Wed, 30 Dec 2026 19:56:13 -0800</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.2-4.zip" length="1951936" type="application/octet-stream" sparkle:edSignature="GotvkjxmL1/S8hnRA7gYk/V3hklNCkMIxHj0xOXD7Ml/pwtS00v1sBKTREb4LqM9cVP/vZKhEmNaT9/DFL4FBA=="/>
+        </item>
+        <item>
             <title>0.2.1</title>
             <pubDate>Wed, 30 Dec 2026 19:50:36 -0800</pubDate>
             <sparkle:version>3</sparkle:version>
