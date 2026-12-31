@@ -1,10 +1,18 @@
 <?xml version="1.0" standalone="yes"?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>WhimsyRun</title>
+        <title>Abby's Whimsy Run</title>
+        <item>
+            <title>0.2.12</title>
+            <pubDate>Wed, 30 Dec 2026 20:58:45 -0800</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.12-14.zip" length="1965872" type="application/octet-stream" sparkle:edSignature="SkXDPreU3cMmZkoowzCoeh83Zi7wWBBKZKG3rYjGtpuSQnoIEOfKUtZlKzsU3wveW47NOMwlvTZQoTHHgVnvBQ=="/>
+        </item>
         <item>
             <title>0.2.11</title>
-            <pubDate>Wed, 30 Dec 2026 20:50:11 -0800</pubDate>
+            <pubDate>Wed, 30 Dec 2026 20:58:29 -0800</pubDate>
             <sparkle:version>13</sparkle:version>
             <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
@@ -12,19 +20,11 @@
         </item>
         <item>
             <title>0.2.10</title>
-            <pubDate>Wed, 30 Dec 2026 20:49:32 -0800</pubDate>
+            <pubDate>Wed, 30 Dec 2026 20:58:29 -0800</pubDate>
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.10-12.zip" length="1956472" type="application/octet-stream" sparkle:edSignature="3iRcd2ozY0h7p1Z/dNBRuk7UqP1LiRtHW9LCcfXG+cO8x4+Okwyv2yx2rMlhqD5ZJgop83rc/hZDZ/drfiQJBQ=="/>
-        </item>
-        <item>
-            <title>0.2.9</title>
-            <pubDate>Wed, 30 Dec 2026 20:49:32 -0800</pubDate>
-            <sparkle:version>11</sparkle:version>
-            <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.9-11.zip" length="1956475" type="application/octet-stream" sparkle:edSignature="dX7Nen30DF1Hep6FcnxOeaCyUyqj03q83df7LGMbJ6ddJaul7kjWd6d07lvTM7MITOFhzsG9rkY3KB1Ej79TAA=="/>
         </item>
     </channel>
 </rss>
