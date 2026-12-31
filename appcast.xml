@@ -3,8 +3,16 @@
     <channel>
         <title>WhimsyRun</title>
         <item>
+            <title>0.2.11</title>
+            <pubDate>Wed, 30 Dec 2026 20:50:11 -0800</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.11-13.zip" length="1958969" type="application/octet-stream" sparkle:edSignature="R8LNSK2AgQpUf0NrXiSnr5PGjmBoshoUpZVW46bopMUqrKRKNCYONGGbN7OxIC3/wAghWGfAVAAi1ODqIBTxDg=="/>
+        </item>
+        <item>
             <title>0.2.10</title>
-            <pubDate>Wed, 30 Dec 2026 20:42:01 -0800</pubDate>
+            <pubDate>Wed, 30 Dec 2026 20:49:32 -0800</pubDate>
             <sparkle:version>12</sparkle:version>
             <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
@@ -12,19 +20,11 @@
         </item>
         <item>
             <title>0.2.9</title>
-            <pubDate>Wed, 30 Dec 2026 20:41:47 -0800</pubDate>
+            <pubDate>Wed, 30 Dec 2026 20:49:32 -0800</pubDate>
             <sparkle:version>11</sparkle:version>
             <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.9-11.zip" length="1956475" type="application/octet-stream" sparkle:edSignature="dX7Nen30DF1Hep6FcnxOeaCyUyqj03q83df7LGMbJ6ddJaul7kjWd6d07lvTM7MITOFhzsG9rkY3KB1Ej79TAA=="/>
-        </item>
-        <item>
-            <title>0.2.8</title>
-            <pubDate>Wed, 30 Dec 2026 20:41:47 -0800</pubDate>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://cliff883.github.io/whimsy-run-updates/WhimsyRun-0.2.8-10.zip" length="1956936" type="application/octet-stream" sparkle:edSignature="s4v6EoslACHxQDM7EzMDTPQJqKZwyarc1R6xjjx3Ye0iyWdJ5R/dD3nEokHy9NOKNcomwje0cW01N31MM8ICCA=="/>
         </item>
     </channel>
 </rss>
